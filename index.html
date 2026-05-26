@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro NES Platformer - World 1-1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="arcade-cabinet">
+        <h2 class="sr-only">A side-scrolling Mario-style platformer game built on HTML5 Canvas</h2>
+        <div id="retro-container">
+            <div id="hud-bar">
+                <div class="hud-item">MARIO<br><span id="sc">000000</span></div>
+                <div class="hud-item">COINS<br>🪙 <span id="cn">00</span></div>
+                <div class="hud-item">WORLD<br>1-1</div>
+                <div class="hud-item">LIVES<br>❤️ <span id="lv">3</span></div>
+                <div class="hud-item">TIME<br>⏳ <span id="tm">300</span></div>
+            </div>
+            <canvas id="gc" width="680" height="400"></canvas>
+            <div id="control-hint">
+                🕹️ Arrow keys / WASD to move · Z or Up to jump · Double jump enabled 🕹️
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

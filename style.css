@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1e1330 0%, #0f071a 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Press Start 2P', Courier, monospace;
+    overflow: hidden;
+}
+
+#arcade-cabinet {
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.9);
+    border: 6px solid #ffcc00;
+    border-radius: 16px;
+    background: #111;
+    padding: 10px;
+    border-style: outset;
+}
+
+#retro-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #000;
+    border-radius: 8px;
+}
+
+#hud-bar {
+    display: flex;
+    justify-content: space-between;
+    width: 680px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    color: #fff;
+    background: #000;
+    padding: 10px 0;
+    border-bottom: 2px solid #333;
+    line-height: 1.6;
+}
+
+.hud-item {
+    text-align: center;
+    flex: 1;
+}
+
+canvas {
+    display: block;
+    image-rendering: pixelated;
+    border: 4px solid #333;
+    border-radius: 4px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,1);
+}
+
+#control-hint {
+    font-size: 10px;
+    color: #aaa;
+    text-align: center;
+    text-shadow: 1px 1px 0 #000;
+    margin-top: 5px;
+    letter-spacing: 0.5px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
